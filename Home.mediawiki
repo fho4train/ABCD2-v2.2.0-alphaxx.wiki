@@ -3,3 +3,8 @@
 ### hoofdstuk2.1
 ## hoodskut 3
 ## hoodskut 4
+* met ster
+1. met cijfer
+> ites raars
+*** en 3 sterren
+
